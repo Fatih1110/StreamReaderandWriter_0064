@@ -9,4 +9,10 @@ int main()
         cout << "selamat belajar di prodi TI UMY" << endl;
         //throw 0.5; //melemparkan sebuah integer maka
         cout << "pernyataan tidak akan ditampilkan" << endl;
-   
+    }
+    //kondisi jika throw yang bertipe data integer
+    catch (int a)
+    {
+        cout << "pengecualian akan di eksekusi" << endl;
+    }
+    
