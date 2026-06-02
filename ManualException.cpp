@@ -7,18 +7,4 @@ int main()
     try
     {
         cout << "selamat belajar di prodi TI UMY" << endl;
-        //throw 0.5; //melemparkan sebuah integer maka
-        cout << "pernyataan tidak akan ditampilkan" << endl;
-    }
-    //kondisi jika throw yang bertipe data integer
-    catch (int a)
-    {
-        cout << "pengecualian akan di eksekusi" << endl;
-    }
-    //kondisi jika throw data selain integer
-    catch (...)
-    {
-        cout << "default pengecualian dieksekusi" << endl;
-    }
-    return 0;
-}
+    
