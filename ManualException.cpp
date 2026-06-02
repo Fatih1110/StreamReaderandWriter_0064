@@ -15,4 +15,9 @@ int main()
     {
         cout << "pengecualian akan di eksekusi" << endl;
     }
-    
+    //kondisi jika throw data selain integer
+    catch (...)
+    {
+        cout << "default pengecualian dieksekusi" << endl;
+    }
+   
